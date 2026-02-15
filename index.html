@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASVAB Mathematics Knowledge (MK) Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen">
+      <h1>ASVAB Mathematics Knowledge (MK) Practice</h1>
+      <p>This practice test contains 100 questions covering key math concepts tested on the ASVAB.</p>
+      <p>You can review/change answers before submitting. Questions are shuffled each attempt.</p>
+
+      
+
+      <button id="begin-btn" class="btn btn-primary">Start Test</button>
+      <p id="load-status" class="load-status" aria-live="polite"></p>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="screen hidden">
+      <header>
+        <h1>ASVAB Mathematics Knowledge (MK) Practice</h1>
+      </header>
+
+      <div class="progress-bar-container" aria-hidden="true">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+
+      <div id="question-num" class="question-counter">Question 1 of 100</div>
+
+      <div id="question-area" class="question-area">
+        <p id="question-text" class="question-text"></p>
+      </div>
+
+      <div id="options" class="answer-options"></div>
+
+      <div class="navigation">
+        <button id="prev-btn" class="btn btn-nav" disabled>Previous</button>
+        <button id="next-btn" class="btn btn-nav">Next</button>
+        <button id="submit-btn" class="btn btn-submit hidden">Submit Test</button>
+      </div>
+    </div>
+
+    <!-- Results Screen -->
+    <div id="results-screen" class="screen hidden">
+      <h1>Test Results</h1>
+      <div id="score-display" class="results-display"></div>
+      <div id="review" class="results-details"></div>
+      <button id="retake-btn" class="btn btn-primary">Retake Test</button>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
